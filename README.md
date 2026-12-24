@@ -1,2 +1,0 @@
-# kumbatovaaylin-cyber-eldana_birthday
-kumbatovaaylin-cyber/eldana_birthday_site
